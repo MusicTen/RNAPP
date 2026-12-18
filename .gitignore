@@ -57,3 +57,6 @@ buck-out/
 
 # CocoaPods
 /ios/Pods/
+
+# Machine-specific Xcode configuration
+ios/.xcode.env.local
